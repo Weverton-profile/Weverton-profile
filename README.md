@@ -74,20 +74,6 @@ Teresina, Piauí – Brasil.
 
 ---
 
-## Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| Financial Management | Personal finance application with PWA support and local data storage. | React, TypeScript, Vite, Tailwind CSS, Dexie |
-| [Digidex](https://github.com/Weverton-profile/digidex) | Catalog project featuring information about Digimon. | HTML |
-| [Project Management](https://github.com/Weverton-profile/gerenciamento_de_projetos) | System simulating project management using Scrum. | Java |
-| [SQL Scripts](https://github.com/Weverton-profile/Scripts-SQL) | SQL scripts developed during my undergraduate studies. | SQL |
-| [Real Estate Management](https://github.com/Weverton-profile/gesta_imobiliaria) | Academic project focused on real estate management. | Elixir |
-| [Artificial Intelligence](https://github.com/Weverton-profile/inteligencia-artificial) | Implementation of algorithms developed for an Artificial Intelligence course. | Python |
-| [TCU Data Collection](https://github.com/Weverton-profile/coleta-de-dados-tcu) | Data collection from a Brazilian Federal Court of Accounts API and database storage. | Java |
-
----
-
 ## GitHub Statistics
 
 <p align="center">
